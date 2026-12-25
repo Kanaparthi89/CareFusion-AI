@@ -34,6 +34,8 @@ Create a .env file in the root directory:
 PINECONE_API_KEY="your_pinecone_api_key"
 GROQ_API_KEY="your_groq_api_key"
 
+Note: the `Data/` folder is not included in this repository. Create it and place a medical reference you are licensed to use (or a public-domain source) there before running `store_index.py`.
+
 5️⃣ Build Vector Index (Embeddings → Pinecone)
 python store_index.py
 
